@@ -2,7 +2,7 @@
 
 **Internship:** Future Interns, Cyber Security Track
 **Task:** 2, Phishing Email Detection & Awareness System
-**Author:** [Shruthi B]
+**Author:** Shruthi B
 
 ## Overview
 This project analyzes six sample emails, classifies each as Safe,
