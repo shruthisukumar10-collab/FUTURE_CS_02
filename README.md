@@ -1,7 +1,9 @@
 # FUTURE_CS_02: Phishing Email Detection & Awareness
 
 **Internship:** Future Interns, Cyber Security Track
+
 **Task:** 2, Phishing Email Detection & Awareness System
+
 **Author:** Shruthi B
 
 ## Overview
