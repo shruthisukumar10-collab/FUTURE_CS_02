@@ -13,7 +13,7 @@ business language. It also gives prevention guidelines for
 employees and organizations.
 
 ## Contents
-- `report/Phishing_Detection_Report.pdf`: the full report
+- `Phishing_Detection_Report.pdf`: the full report
 
 ## Method
 Each email was checked for: sender and domain, email headers
